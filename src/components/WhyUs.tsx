@@ -45,7 +45,7 @@ export function WhyUs() {
 
   return (
     <section
-      id="tentang"
+      id="keunikan"
       ref={sectionRef}
       aria-labelledby="tentang-heading"
       className="w-full py-16 sm:py-20 lg:py-24 bg-[#FFF9F2] border-b border-orange-100"

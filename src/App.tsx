@@ -8,6 +8,7 @@ import { Hero } from './components/Hero';
 import { Marquee } from './components/Marquee';
 import { Navbar } from './components/Navbar';
 import { ProductShowcase } from './components/ProductShowcase';
+import { Story } from './components/Story';
 import { WhyUs } from './components/WhyUs';
 
 export function App() {
@@ -62,6 +63,7 @@ export function App() {
 
         <main id="main-content" className="w-full">
           <Hero />
+          <Story />
           <Marquee />
           <WhyUs />
           <Gallery />
