@@ -37,10 +37,10 @@ export function Footer() {
 
             <div className="pt-1 space-y-1.5 text-sm text-[#FEF3C7]">
               <p>
-                <span className="font-bold text-[#F4A236]">Lokasi dapur:</span> Cepu, Kabupaten Blora, Jawa Tengah
+                <span className="font-bold text-[#F4A236]">Lokasi dapur:</span> Jl. Giyanti No.40, Kali Gagakan, Desa Ngroto, Kec. Cepu, Kabupaten Blora, Jawa Tengah 58315
               </p>
               <p>
-                <span className="font-bold text-[#F4A236]">Jam layanan:</span> Senin sampai Sabtu, 08.00 - 17.00 WIB
+                <span className="font-bold text-[#F4A236]">Jam layanan:</span> Senin - Sabtu, 09.00 – 20.00 WIB
               </p>
             </div>
           </div>
