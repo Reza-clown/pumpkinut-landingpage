@@ -124,7 +124,7 @@ export function Footer() {
                   <li key={channel}>
                     <span className="inline-flex items-center gap-1.5 rounded-lg border border-[#FFFDF9]/25 bg-[#FFFDF9]/8 px-2.5 py-1.5 text-xs font-semibold text-[#FFF9F2]/85">
                       <span>{channel}</span>
-                      <span className="text-[11px] text-[#F4A236]">(Segera hadir)</span>
+                      <span className="text-[11px] text-[#F4A236]">(@pumpkinutfood)</span>
                     </span>
                   </li>
                 ))}

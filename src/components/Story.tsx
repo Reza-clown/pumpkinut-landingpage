@@ -1,5 +1,5 @@
 import { motion, useReducedMotion } from 'framer-motion';
-import { PumpkinMark } from './BrandIcons';
+import { EggRollIcon, PumpkinMark } from './BrandIcons';
 import { ProductImage } from './ProductImage';
 
 export function Story() {
@@ -59,10 +59,29 @@ export function Story() {
               <span className="mt-3 inline-block rounded-full bg-[#2D1810] px-3 py-1 text-xs font-extrabold tracking-wide text-[#FFFDF9]">
                 AWAL SEBUAH WARISAN
               </span>
+              <motion.div
+                aria-hidden="true"
+                animate={prefersReducedMotion ? undefined : { y: [0, -6, 0], rotate: [3, -3, 3] }}
+                transition={{ duration: 3.2, repeat: Infinity, ease: 'easeInOut' }}
+                className="mt-6 flex items-center gap-3"
+              >
+                <div className="flex h-14 w-14 items-center justify-center rounded-full border-2 border-[#2D1810] bg-[#FFFDF9] shadow-[3px_4px_0_#F4A236]">
+                  <EggRollIcon className="h-9 w-9" />
+                </div>
+                <PumpkinMark className="h-12 w-12" />
+                <span className="h-2 w-2 rounded-full bg-[#2D1810]" />
+                <span className="h-2 w-2 rounded-full bg-[#F4A236]" />
+                <span className="h-2 w-2 rounded-full bg-[#B53E00]" />
+              </motion.div>
             </div>
-            <p className="mt-8 text-base leading-relaxed text-[#5E3E31] sm:text-lg">
-              Sejak tahun itu, resep egg roll waluh warisan keluarga kami hadir sebagai camilan sederhana yang penuh kenangan.
-            </p>
+            <div className="mt-8">
+              <p className="text-base leading-relaxed text-[#5E3E31] sm:text-lg">
+                Sejak tahun itu, resep egg roll waluh warisan keluarga kami hadir sebagai camilan sederhana yang penuh kenangan.
+              </p>
+              <p className="mt-4 border-t-2 border-dashed border-[#F4A236]/60 pt-4 font-hand text-2xl font-bold text-[#B53E00]">
+                Resep nenek, rasa yang tetap hidup.
+              </p>
+            </div>
           </motion.article>
 
           <motion.div
@@ -103,10 +122,29 @@ export function Story() {
               <span className="mt-3 inline-block rounded-full border-2 border-[#2D1810] bg-[#FFFDF9] px-3 py-1 text-xs font-extrabold tracking-wide text-[#2D1810]">
                 RASA FAVORIT DIHADIRKAN
               </span>
+              <motion.div
+                aria-hidden="true"
+                animate={prefersReducedMotion ? undefined : { y: [0, -6, 0], rotate: [-3, 3, -3] }}
+                transition={{ duration: 3.2, repeat: Infinity, ease: 'easeInOut' }}
+                className="mt-6 flex items-center gap-3"
+              >
+                <div className="flex h-14 w-14 items-center justify-center rounded-full border-2 border-[#2D1810] bg-[#FFFDF9] shadow-[3px_4px_0_#F4A236]">
+                  <PumpkinMark className="h-9 w-9" />
+                </div>
+                <EggRollIcon className="h-12 w-12" />
+                <span className="h-2 w-2 rounded-full bg-[#B53E00]" />
+                <span className="h-2 w-2 rounded-full bg-[#F4A236]" />
+                <span className="h-2 w-2 rounded-full bg-[#2D1810]" />
+              </motion.div>
             </div>
-            <p className="mt-8 text-base leading-relaxed text-[#5E3E31] sm:text-lg">
-              Kami mengubah resep agar mendekati rasa egg roll favorit yang kami sukai. Gulungan boleh berbeda, tetapi rasa istimewanya tetap sama.
-            </p>
+            <div className="mt-8">
+              <p className="text-base leading-relaxed text-[#5E3E31] sm:text-lg">
+                Kami mengubah resep agar mendekati rasa egg roll favorit yang kami sukai. Gulungan boleh berbeda, tetapi rasa istimewanya tetap sama.
+              </p>
+              <p className="mt-4 border-t-2 border-dashed border-[#B53E00]/25 pt-4 font-hand text-2xl font-bold text-[#B53E00]">
+                Dari dapur keluarga, untuk semua keluarga.
+              </p>
+            </div>
           </motion.article>
         </div>
 
