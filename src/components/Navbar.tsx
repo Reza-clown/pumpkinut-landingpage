@@ -11,7 +11,7 @@ const LEFT_LINKS = [
 
 const RIGHT_LINKS = [
   { href: '#paket', label: 'VARIAN & PAKET' },
-  { href: '#kontak', label: 'HUBUNGI KAMI' },
+  { href: '#pesan-langsung', label: 'HUBUNGI KAMI' },
 ];
 
 const ALL_LINKS = [
@@ -19,7 +19,7 @@ const ALL_LINKS = [
   { href: '#tentang', label: 'TENTANG KAMI' },
   { href: '#galeri', label: 'MOMEN SANTAI' },
   { href: '#paket', label: 'VARIAN & PAKET' },
-  { href: '#kontak', label: 'HUBUNGI KAMI' },
+  { href: '#pesan-langsung', label: 'HUBUNGI KAMI' },
 ];
 
 export function Navbar() {

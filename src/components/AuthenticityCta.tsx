@@ -84,11 +84,12 @@ export function AuthenticityCta() {
 
         {/* High-Impact Warm Pumpkin Orange WhatsApp Business CTA Banner */}
         <motion.div
+          id="pesan-langsung"
           initial={prefersReducedMotion ? false : { opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
-          className="relative overflow-hidden rounded-[26px] border-[3px] border-[#2D1810] bg-gradient-to-br from-[#FF8C42] via-[#FF6B1A] to-[#F97316] p-7 sm:p-10 lg:p-14 shadow-[7px_9px_0_#2D1810]"
+          className="relative scroll-mt-28 overflow-hidden rounded-[26px] border-[3px] border-[#2D1810] bg-gradient-to-br from-[#FF8C42] via-[#FF6B1A] to-[#F97316] p-7 sm:p-10 lg:p-14 shadow-[7px_9px_0_#2D1810]"
         >
           <div className="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
             <div className="max-w-2xl">

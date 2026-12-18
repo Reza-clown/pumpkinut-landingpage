@@ -5,8 +5,23 @@ import {
 } from '../config/whatsapp';
 import { WhatsAppIcon } from './BrandIcons';
 
-// TODO: Isi URL resmi Instagram, TikTok, dan Shopee PumpkinutFood saat akun siap dipublikasikan
-const UPCOMING_CHANNELS = ['Instagram', 'TikTok', 'Shopee'];
+const SOCIAL_CHANNELS = [
+  {
+    name: 'Instagram',
+    handle: '@pumpkinutfood',
+    href: 'https://www.instagram.com/pumpkinutfood/',
+  },
+  {
+    name: 'Shopee',
+    handle: '@pumpkinutfood',
+    href: 'https://shopee.co.id/pumpkinutfood',
+  },
+  {
+    name: 'TikTok',
+    handle: '@officialpumpkinutfood',
+    href: 'https://www.tiktok.com/@officialpumpkinutfood?lang=id-ID',
+  },
+];
 
 export function Footer() {
   const waHref = getWhatsAppUrl();
@@ -85,7 +100,7 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href="#kontak"
+                  href="#pesan-langsung"
                   className="inline-flex items-center min-h-[44px] sm:min-h-[38px] text-[#FFF9F2] hover:text-[#F4A236] transition-colors"
                 >
                   Hubungi Kami
@@ -120,14 +135,26 @@ export function Footer() {
                 Media Sosial &amp; Marketplace
               </p>
               <ul className="flex flex-wrap gap-2">
-                {UPCOMING_CHANNELS.map((channel) => (
-                  <li key={channel}>
-                    <span className="inline-flex items-center gap-1.5 rounded-lg border border-[#FFFDF9]/25 bg-[#FFFDF9]/8 px-2.5 py-1.5 text-xs font-semibold text-[#FFF9F2]/85">
-                      <span>{channel}</span>
-                      <span className="text-[11px] text-[#F4A236]">(@pumpkinutfood)</span>
-                    </span>
+                {SOCIAL_CHANNELS.map((channel) => (
+                  <li key={channel.name}>
+                    <a
+                      href={channel.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`Buka ${channel.name} PumpkinutFood`}
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-[#FFFDF9]/25 bg-[#FFFDF9]/8 px-2.5 py-1.5 text-xs font-semibold text-[#FFF9F2]/85 hover:border-[#F4A236] hover:text-[#F4A236] transition-colors"
+                    >
+                      <span>{channel.name}</span>
+                      <span className="text-[11px] text-[#F4A236]">{channel.handle}</span>
+                    </a>
                   </li>
                 ))}
+                <li>
+                  <span className="inline-flex items-center gap-1.5 rounded-lg border border-[#FFFDF9]/25 bg-[#FFFDF9]/8 px-2.5 py-1.5 text-xs font-semibold text-[#FFF9F2]/85">
+                    <span>Facebook</span>
+                    <span className="text-[11px] text-[#F4A236]">(URL ditanyakan)</span>
+                  </span>
+                </li>
               </ul>
             </div>
           </div>

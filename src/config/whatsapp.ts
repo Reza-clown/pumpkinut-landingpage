@@ -1,6 +1,6 @@
 // Konfigurasi Terpusat WhatsApp Business PumpkinutFood
 // PENGINGAT: Ganti WA_BUSINESS_NUMBER di bawah dengan nomor WhatsApp Business aktif (format 628xxxxxxxxxx tanpa tanda + atau spasi)
-export const WA_BUSINESS_NUMBER = '628996614814';
+export const WA_BUSINESS_NUMBER = '6285293453023';
 
 export const WA_IS_PLACEHOLDER = WA_BUSINESS_NUMBER.includes('X');
 
