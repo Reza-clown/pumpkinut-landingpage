@@ -21,6 +21,11 @@ const SOCIAL_CHANNELS = [
     handle: '@officialpumpkinutfood',
     href: 'https://www.tiktok.com/@officialpumpkinutfood?lang=id-ID',
   },
+  {
+    name: 'Facebook',
+    handle: '@pumpkinutfood',
+    href: 'https://www.facebook.com/share/1EBg93EwGP/',
+  },
 ];
 
 export function Footer() {
@@ -149,12 +154,6 @@ export function Footer() {
                     </a>
                   </li>
                 ))}
-                <li>
-                  <span className="inline-flex items-center gap-1.5 rounded-lg border border-[#FFFDF9]/25 bg-[#FFFDF9]/8 px-2.5 py-1.5 text-xs font-semibold text-[#FFF9F2]/85">
-                    <span>Facebook</span>
-                    <span className="text-[11px] text-[#F4A236]">(URL ditanyakan)</span>
-                  </span>
-                </li>
               </ul>
             </div>
           </div>
