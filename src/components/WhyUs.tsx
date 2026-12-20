@@ -1,10 +1,10 @@
 import { useRef } from 'react';
 import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion';
 import {
+  BrandLogoMark,
   ButterIcon,
   EggRollIcon,
   HalalShieldIcon,
-  PumpkinMark,
 } from './BrandIcons';
 import { ProductImage } from './ProductImage';
 
@@ -112,8 +112,8 @@ export function WhyUs() {
             className="mt-7 rounded-2xl bg-[#FEF3C7] border-2 border-[#2D1810] p-5 sm:p-6 shadow-[4px_5px_0_#2D1810]"
           >
             <div className="flex items-start gap-4">
-              <div className="shrink-0 w-12 h-12 rounded-xl bg-[#FFFDF9] border-2 border-[#2D1810] flex items-center justify-center">
-                <PumpkinMark className="w-7 h-7" />
+              <div className="shrink-0 flex items-center justify-center">
+                <BrandLogoMark size="md" />
               </div>
               <div>
                 <h3 className="font-display font-bold text-lg sm:text-xl text-[#2D1810]">

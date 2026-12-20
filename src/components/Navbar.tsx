@@ -91,7 +91,7 @@ export function Navbar() {
             href={waUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-tactile-orange inline-flex items-center gap-2 rounded-full px-5 min-h-[44px] whitespace-nowrap text-sm font-extrabold shrink-0"
+            className="btn-tactile-wa inline-flex items-center gap-2 rounded-full px-5 min-h-[44px] whitespace-nowrap text-sm font-extrabold shrink-0"
           >
             <WhatsAppIcon className="w-4 h-4 shrink-0" />
             <span>Pesan via WA</span>
@@ -105,7 +105,7 @@ export function Navbar() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Pesan via WhatsApp Business"
-            className="btn-tactile-orange inline-flex items-center gap-1.5 rounded-full px-3.5 min-h-[44px] whitespace-nowrap text-xs sm:text-sm font-extrabold"
+            className="btn-tactile-wa inline-flex items-center gap-1.5 rounded-full px-3.5 min-h-[44px] whitespace-nowrap text-xs sm:text-sm font-extrabold"
           >
             <WhatsAppIcon className="w-4 h-4 shrink-0" />
             <span>Pesan via WA</span>

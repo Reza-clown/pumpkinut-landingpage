@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Pause, Play } from 'lucide-react';
-import { PumpkinMark } from './BrandIcons';
+import { BrandLogoMark } from './BrandIcons';
 
 const MARQUEE_ITEMS = [
   'EGG ROLL WALUH KHAS CEPU',
@@ -35,7 +35,7 @@ export function Marquee() {
                   key={`${dupIndex}-${item}`}
                   className="inline-flex items-center gap-4 font-display font-bold text-sm sm:text-base tracking-wide text-[#2D1810] whitespace-nowrap"
                 >
-                  <PumpkinMark className="w-5 h-5 shrink-0" />
+                  <BrandLogoMark size="sm" />
                   <span>{item}</span>
                 </span>
               ))}

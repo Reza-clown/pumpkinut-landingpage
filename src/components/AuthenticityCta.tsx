@@ -6,9 +6,9 @@ import {
 } from '../config/whatsapp';
 import {
   BoxPackIcon,
+  BrandLogoMark,
   ButterIcon,
   HalalShieldIcon,
-  PumpkinMark,
   WhatsAppIcon,
 } from './BrandIcons';
 
@@ -35,7 +35,7 @@ const PACKAGING_FACTS = [
     label: 'Asal Produk',
     value: 'Khas Cepu, Blora',
     detail: 'Diolah dari waluh pilihan Jawa Tengah.',
-    Icon: PumpkinMark,
+    Icon: BrandLogoMark,
   },
 ];
 
@@ -118,7 +118,7 @@ export function AuthenticityCta() {
                 href={waUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-tactile-solid inline-flex items-center justify-center gap-2.5 rounded-full px-8 min-h-[54px] font-display font-bold text-base tracking-wide"
+                className="btn-tactile-wa inline-flex items-center justify-center gap-2.5 rounded-full px-8 min-h-[54px] font-display font-bold text-base tracking-wide"
               >
                 <WhatsAppIcon className="w-5 h-5 shrink-0" />
                 <span>Chat WhatsApp Sekarang</span>

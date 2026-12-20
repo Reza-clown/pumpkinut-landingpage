@@ -1,5 +1,5 @@
 import { motion, useReducedMotion } from 'framer-motion';
-import { EggRollIcon, PumpkinMark } from './BrandIcons';
+import { BrandLogoMark } from './BrandIcons';
 import { ProductImage } from './ProductImage';
 
 export function Story() {
@@ -30,7 +30,7 @@ export function Story() {
           className="mx-auto max-w-3xl text-center"
         >
           <div className="inline-flex items-center gap-2 rounded-full border-2 border-[#E65100]/25 bg-[#FEF3C7] px-4 py-2 text-xs font-extrabold tracking-[0.18em] text-[#B53E00]">
-            <PumpkinMark className="h-4 w-4" />
+            <BrandLogoMark size="sm" />
             CERITA PUMPKINUTFOOD
           </div>
           <h2
@@ -44,44 +44,30 @@ export function Story() {
           </h2>
         </motion.div>
 
-        <div className="mt-12 grid grid-cols-1 items-stretch gap-6 lg:mt-16 lg:grid-cols-[1fr_1.08fr_1fr] lg:gap-5 xl:gap-8">
+        <div className="mt-12 grid grid-cols-1 items-center gap-6 lg:mt-16 lg:grid-cols-[1fr_1.08fr_1fr] lg:gap-5 xl:gap-8">
           <motion.article
             initial={prefersReducedMotion ? false : { opacity: 0, x: -24 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.25 }}
             transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
-            className="relative flex min-h-[280px] flex-col justify-between rounded-[28px] border-[3px] border-[#2D1810] bg-[#FFF9F2] p-6 shadow-[7px_8px_0_#F4A236] sm:p-8"
+            className="relative flex h-auto flex-col gap-5 rounded-[28px] border-[3px] border-[#2C1A12] bg-[#FFFDF7] p-6 text-left shadow-[7px_8px_0_#F4A236] sm:p-8"
           >
             <div>
               <p className="font-display text-6xl font-extrabold leading-none text-[#F4A236] sm:text-7xl">
                 2011
               </p>
-              <span className="mt-3 inline-block rounded-full bg-[#2D1810] px-3 py-1 text-xs font-extrabold tracking-wide text-[#FFFDF9]">
+              <span className="mt-3 inline-block rounded-full bg-[#2C1A12] px-3 py-1 text-xs font-extrabold tracking-wide text-[#FFFDF9]">
                 AWAL SEBUAH WARISAN
               </span>
-              <motion.div
-                aria-hidden="true"
-                animate={prefersReducedMotion ? undefined : { y: [0, -6, 0], rotate: [3, -3, 3] }}
-                transition={{ duration: 3.2, repeat: Infinity, ease: 'easeInOut' }}
-                className="mt-6 flex items-center gap-3"
-              >
-                <div className="flex h-14 w-14 items-center justify-center rounded-full border-2 border-[#2D1810] bg-[#FFFDF9] shadow-[3px_4px_0_#F4A236]">
-                  <EggRollIcon className="h-9 w-9" />
-                </div>
-                <PumpkinMark className="h-12 w-12" />
-                <span className="h-2 w-2 rounded-full bg-[#2D1810]" />
-                <span className="h-2 w-2 rounded-full bg-[#F4A236]" />
-                <span className="h-2 w-2 rounded-full bg-[#B53E00]" />
-              </motion.div>
             </div>
-            <div className="mt-8">
-              <p className="text-base leading-relaxed text-[#5E3E31] sm:text-lg">
-                Sejak tahun itu, resep egg roll waluh warisan keluarga kami hadir sebagai camilan sederhana yang penuh kenangan.
-              </p>
-              <p className="mt-4 border-t-2 border-dashed border-[#F4A236]/60 pt-4 font-hand text-2xl font-bold text-[#B53E00]">
-                Resep nenek, rasa yang tetap hidup.
-              </p>
-            </div>
+
+            <p className="text-base leading-relaxed text-[#5E3E31] sm:text-lg">
+              Sejak tahun itu, resep egg roll waluh warisan keluarga kami hadir sebagai camilan sederhana yang penuh kenangan.
+            </p>
+
+            <p className="rounded-lg border-l-[3px] border-[#F59E0B] bg-[#F6EFE2] px-3.5 py-2.5 font-hand text-xl font-bold leading-snug text-[#B53E00] sm:text-2xl">
+              Resep nenek, rasa yang tetap hidup.
+            </p>
           </motion.article>
 
           <motion.div
@@ -113,38 +99,24 @@ export function Story() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.25 }}
             transition={{ duration: 0.55, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
-            className="relative flex min-h-[280px] flex-col justify-between rounded-[28px] border-[3px] border-[#2D1810] bg-[#FEF3C7] p-6 shadow-[7px_8px_0_#B53E00] sm:p-8"
+            className="relative flex h-auto flex-col gap-5 rounded-[28px] border-[3px] border-[#2C1A12] bg-[#FEF2C4] p-6 text-left shadow-[7px_8px_0_#B53E00] sm:p-8"
           >
             <div>
               <p className="font-display text-6xl font-extrabold leading-none text-[#B53E00] sm:text-7xl">
                 2023
               </p>
-              <span className="mt-3 inline-block rounded-full border-2 border-[#2D1810] bg-[#FFFDF9] px-3 py-1 text-xs font-extrabold tracking-wide text-[#2D1810]">
+              <span className="mt-3 inline-block rounded-full border-2 border-[#2C1A12] bg-[#FFFDF9] px-3 py-1 text-xs font-extrabold tracking-wide text-[#2C1A12]">
                 RASA FAVORIT DIHADIRKAN
               </span>
-              <motion.div
-                aria-hidden="true"
-                animate={prefersReducedMotion ? undefined : { y: [0, -6, 0], rotate: [-3, 3, -3] }}
-                transition={{ duration: 3.2, repeat: Infinity, ease: 'easeInOut' }}
-                className="mt-6 flex items-center gap-3"
-              >
-                <div className="flex h-14 w-14 items-center justify-center rounded-full border-2 border-[#2D1810] bg-[#FFFDF9] shadow-[3px_4px_0_#F4A236]">
-                  <PumpkinMark className="h-9 w-9" />
-                </div>
-                <EggRollIcon className="h-12 w-12" />
-                <span className="h-2 w-2 rounded-full bg-[#B53E00]" />
-                <span className="h-2 w-2 rounded-full bg-[#F4A236]" />
-                <span className="h-2 w-2 rounded-full bg-[#2D1810]" />
-              </motion.div>
             </div>
-            <div className="mt-8">
-              <p className="text-base leading-relaxed text-[#5E3E31] sm:text-lg">
-                Kami mengubah resep agar mendekati rasa egg roll favorit yang kami sukai. Gulungan boleh berbeda, tetapi rasa istimewanya tetap sama.
-              </p>
-              <p className="mt-4 border-t-2 border-dashed border-[#B53E00]/25 pt-4 font-hand text-2xl font-bold text-[#B53E00]">
-                Dari dapur keluarga, untuk semua keluarga.
-              </p>
-            </div>
+
+            <p className="text-base leading-relaxed text-[#5E3E31] sm:text-lg">
+              Kami mengubah resep agar mendekati rasa egg roll favorit yang kami sukai. Gulungan boleh berbeda, tetapi rasa istimewanya tetap sama.
+            </p>
+
+            <p className="rounded-lg border-l-[3px] border-[#B4430E] bg-[#F9E4A6] px-3.5 py-2.5 font-hand text-xl font-bold leading-snug text-[#B53E00] sm:text-2xl">
+              Dari dapur keluarga, untuk semua keluarga.
+            </p>
           </motion.article>
         </div>
 

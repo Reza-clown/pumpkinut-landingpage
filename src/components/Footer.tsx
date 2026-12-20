@@ -1,9 +1,16 @@
 import {
   WA_BUSINESS_NUMBER,
+  WA_CS_MESSAGE,
   WA_IS_PLACEHOLDER,
   getWhatsAppUrl,
 } from '../config/whatsapp';
 import { WhatsAppIcon } from './BrandIcons';
+
+const KITCHEN_ADDRESS =
+  'Jl. Giyanti No.40, Kali Gagakan, Desa Ngroto, Kec. Cepu, Kabupaten Blora, Jawa Tengah 58315';
+const KITCHEN_MAPS_URL = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+  KITCHEN_ADDRESS,
+)}`;
 
 const SOCIAL_CHANNELS = [
   {
@@ -30,6 +37,7 @@ const SOCIAL_CHANNELS = [
 
 export function Footer() {
   const waHref = getWhatsAppUrl();
+  const waCsHref = getWhatsAppUrl(WA_CS_MESSAGE);
 
   return (
     <footer className="w-full bg-[#2D1810] text-[#FFFDF9] border-t-4 border-[#FF6B1A]">
@@ -57,7 +65,15 @@ export function Footer() {
 
             <div className="pt-1 space-y-1.5 text-sm text-[#FEF3C7]">
               <p>
-                <span className="font-bold text-[#F4A236]">Lokasi dapur:</span> Jl. Giyanti No.40, Kali Gagakan, Desa Ngroto, Kec. Cepu, Kabupaten Blora, Jawa Tengah 58315
+                <span className="font-bold text-[#F4A236]">Lokasi dapur:</span>{' '}
+                <a
+                  href={KITCHEN_MAPS_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="cursor-pointer hover:underline underline-offset-4 decoration-[#FEF3C7]/75 transition-colors"
+                >
+                  {KITCHEN_ADDRESS}
+                </a>
               </p>
               <p>
                 <span className="font-bold text-[#F4A236]">Jam layanan:</span> Senin - Sabtu, 09.00 – 20.00 WIB
@@ -105,8 +121,10 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href="#pesan-langsung"
-                  className="inline-flex items-center min-h-[44px] sm:min-h-[38px] text-[#FFF9F2] hover:text-[#F4A236] transition-colors"
+                  href={waCsHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center min-h-[44px] sm:min-h-[38px] cursor-pointer text-[#FFF9F2] hover:text-[#F4A236] transition-colors"
                 >
                   Hubungi Kami
                 </a>
@@ -124,7 +142,7 @@ export function Footer() {
               href={waHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-xl bg-[#F4A236] text-[#2D1810] px-4 min-h-[46px] text-sm font-extrabold hover:bg-[#FEF3C7] transition-colors"
+              className="btn-tactile-wa inline-flex items-center gap-2 rounded-xl px-4 min-h-[46px] text-sm font-extrabold"
             >
               <WhatsAppIcon className="w-4 h-4 shrink-0" />
               <span>Chat WhatsApp Business</span>

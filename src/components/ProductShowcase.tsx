@@ -137,7 +137,7 @@ function ProductCard({
           href={getWhatsAppUrl(product.whatsappMessage)}
           target="_blank"
           rel="noopener noreferrer"
-          className="btn-tactile-orange mt-4 w-full inline-flex items-center justify-center gap-2 rounded-full min-h-[50px] px-5 font-display font-bold text-sm sm:text-base tracking-wide uppercase"
+          className="btn-tactile-wa mt-4 w-full inline-flex items-center justify-center gap-2 rounded-full min-h-[50px] px-5 font-display font-bold text-sm sm:text-base tracking-wide uppercase"
         >
           <WhatsAppIcon className="w-4 h-4 shrink-0" />
           <span>BELI SEKARANG</span>

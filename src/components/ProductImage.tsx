@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { PumpkinMark } from './BrandIcons';
+import { BrandLogoMark } from './BrandIcons';
 
 interface ProductImageProps {
   src: string;
@@ -29,7 +29,7 @@ export function ProductImage({
         aria-label={alt}
         className={`flex flex-col items-center justify-center gap-2 bg-[#FEF3C7] text-[#2D1810] p-6 text-center ${className}`}
       >
-        <PumpkinMark className="w-10 h-10" />
+        <BrandLogoMark size="md" />
         <p className="font-display font-bold text-sm">{fallbackLabel}</p>
         <p className="text-xs text-[#5E3E31]">Gambar tidak dapat dimuat</p>
       </div>
